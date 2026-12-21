@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Film ve Dizi Listem</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="kutu">
+      <h2>Film / Dizi Takip</h2>
+
+      <div class="giris">
+        <input type="text" id="ad" placeholder="Film veya dizi adı" />
+        <select id="tur">
+          <option value="Bilim Kurgu">Bilim Kurgu</option>
+          <option value="Dram">Dram</option>
+          <option value="Komedi">Komedi</option>
+          <option value="Korku">Korku</option>
+        </select>
+        <input type="date" id="tarih" />
+        <button id="ekleBtn" onclick="kaydet()">Ekle</button>
+      </div>
+      <ul id="liste"></ul>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
